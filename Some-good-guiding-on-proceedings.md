@@ -1,4 +1,4 @@
-Mapping (BWA) and visualisation (Integrative Genomics Viewer (IGV)) of mapping 
+Mapping (BWA) and visualisation (Integrative Genomics Viewer (IGV)) of mapping: 
 https://inf-biox121.readthedocs.io/en/2016/Assembly/practicals/03_Mapping_reads_to_an_assembly.html 
 
 How (Chang & Larracuente 2019) used falcon:
