@@ -3,3 +3,6 @@ https://inf-biox121.readthedocs.io/en/2016/Assembly/practicals/03_Mapping_reads_
 
 How (Chang & Larracuente 2019) used falcon:
 https://figshare.com/articles/dataset/Supplemental_Material_for_Chang_and_Larracuente_2018/7294937?file=13477364 
+
+and some more of their overall codes:
+https://figshare.com/articles/dataset/Supplemental_Material_for_Chang_and_Larracuente_2018/7294937?file=13477361 
