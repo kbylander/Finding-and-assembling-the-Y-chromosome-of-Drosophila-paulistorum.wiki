@@ -16,3 +16,6 @@ willistoni assembly (with Y chrom):
 O11 result folder:
 /proj/sllstore2017063/y_chromosome/nobackup/results/D_paulistorum_O11_res
 
+to O11 female illumina reads:
+/proj/sllstore2017063/y_chromosome/rawdata/O11_data/short_read_data
+
