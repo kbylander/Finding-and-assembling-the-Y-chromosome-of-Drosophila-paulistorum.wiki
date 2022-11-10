@@ -6,3 +6,13 @@ https://figshare.com/articles/dataset/Supplemental_Material_for_Chang_and_Larrac
 
 and some more of their overall codes:
 https://figshare.com/articles/dataset/Supplemental_Material_for_Chang_and_Larracuente_2018/7294937?file=13477361 
+
+paths:
+O11 assembly: 
+/proj/sllstore2017063/y_chromosome/rawdata/O11_data
+
+willistoni assembly (with Y chrom):
+
+O11 result folder:
+/proj/sllstore2017063/y_chromosome/nobackup/results/D_paulistorum_O11_res
+
