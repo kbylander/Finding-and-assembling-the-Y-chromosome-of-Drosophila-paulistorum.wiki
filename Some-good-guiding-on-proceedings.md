@@ -12,9 +12,10 @@ O11 assembly:
 /proj/sllstore2017063/y_chromosome/rawdata/O11_data
 
 willistoni assembly (with Y chrom):
+/proj/sllstore2017063/y_chromosome/D_willistoni_ref_genome/ncbi_dataset/data/GCF_018902025.1/GCF_018902025.1_UCI_dwil_1.1_genomic.fna
 
 O11 result folder:
-/proj/sllstore2017063/y_chromosome/nobackup/results/D_paulistorum_O11_res
+/proj/sllstore2017063/y_chromosome/nobackup/results/D_paulistorum_O11_res/*
 
 to O11 female illumina reads:
 /proj/sllstore2017063/y_chromosome/rawdata/O11_data/short_read_data
