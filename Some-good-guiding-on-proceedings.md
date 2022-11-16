@@ -1,3 +1,5 @@
+interactive command: interactive -A snic2022-22-721 -p core -t 01:00:00
+
 Mapping (BWA) and visualisation (Integrative Genomics Viewer (IGV)) of mapping: 
 https://inf-biox121.readthedocs.io/en/2016/Assembly/practicals/03_Mapping_reads_to_an_assembly.html 
 
