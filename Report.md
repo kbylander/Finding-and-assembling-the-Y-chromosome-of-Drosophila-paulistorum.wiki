@@ -1,4 +1,3 @@
-Final report
 
 # Finding and assembling the Y chromosome of _Drosophila paulistorum_
 
