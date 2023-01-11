@@ -195,8 +195,7 @@ Considering the well-known difficulty of assembling repeat-rich regions, it was 
 
 Figure 2 is an overview of the workflow in this project. The blue section describes the different methods used to evaluate whether the Y chromosome is already well assembled in the provided assemblies. The green part describes what to do if it appears to be well assembled, while the purple part describes what to do in the opposite case. To be considered well assembled, one should expect Y-linked genes in the assembly and a whole genome alignment indicates that the Y chromosome is complete to some extent. The pink section describes the pipeline used for such a case when the Y chromosome is not complete, this includes extraction of putative Y-contigs, assemblies as well as several methods for evaluation of the assemblies.
 
-![](RackMultipart20230111-1-ytmjru_html_68484d7471c0f716.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image10.png)
 _Figure 2. An overview of the workflow for the project. The project is divided into evaluating the provided assemblies for Y chromosome content and making_ de novo _assemblies using putative Y Nanopore reads._
 
 ## 3.1 Data
@@ -294,8 +293,7 @@ As you can see, considering that these are the results of whole genome alignment
 
 With over 700 _D. willistoni_ putative Y-contig, manual searching of each contig was too demanding, thus opting for a more general investigation of potential contigs with Y-linked presence.
 
-## ![](RackMultipart20230111-1-ytmjru_html_a12ec377f9a4300a.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image6.png)
 _Figure 3: Mummerplot of A: CANU-Full (Y-axis) and D. willistoni's Y contigs (X- axis), and B: NDN-Full (Y-axis) and D. willistoni's Y contigs (X-axis). Minimal alignment length was 5000 bp for both A and B. Red color indicates forward matches whereas blue instead signifies reverse matches._
 
 In Figure 3, there are some contigs with many alignments to _D. willistoni_'s Y-linked contigs while other contigs are sparse. For CANU-Full (Figure 3A) especially, the number of dots are higher than for NDN-Full (Figure 3B), suggesting more Y chromosome presence than NDN-Full. In both Figure 3A and B, the majority of matches are reversed.
@@ -306,16 +304,13 @@ Depth of mapped female and mixed Illumina reads to the full genome assemblies we
 
 The distribution of ratios was plotted and showed clear peaks on ratios of zero, around 0.9 and around 1.25 for NDN-Full (Figure 4A) and 0, 1 and 1.3 for CANU-Full (Figure 4B) representing putative Y chromosome regions, autosomal regions and X chromosomal regions respectively. This is a strong indication that there are contigs in both assemblies with Y chromosome origin.
 
-![](RackMultipart20230111-1-ytmjru_html_9a8a13e036586c46.png)
-
-_Figure 4: The average depth ratio between female and mixed illumina reads in 10 kb regions of the genome. Note that the Y axis is on a different scale in A and B, making the occurrences not directly comparable. The peaks at 0.0, 0.9 and 1.25 in_ A _and at 0, 1 and 1.3 in_ B _correspond to regions likely to be found in the Y chromosome, the autosomes and the X chromosome respectively._
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image11.png)_Figure 4: The average depth ratio between female and mixed illumina reads in 10 kb regions of the genome. Note that the Y axis is on a different scale in A and B, making the occurrences not directly comparable. The peaks at 0.0, 0.9 and 1.25 in_ A _and at 0, 1 and 1.3 in_ B _correspond to regions likely to be found in the Y chromosome, the autosomes and the X chromosome respectively._
 
 The contigs with a Female/Mixed depth ratio of 0 were extracted into a list of putative Y-contigs (data/putative\_contigs\_NDN-Full.csv, data/putative\_contigs\_CANU-Full.csv). From NDN-Full 49 contigs with a total length of 20.7 Mb were extracted. The 111 800 nanopore reads that mapped to these contigs and were extracted for Y-specific assembly had a total length of 1.6 Gb (Table 2: NDN-PY contigs). 152 putative Y contigs were extracted from CANU-Full, with a total length of 15.2 Mb. From these contigs 23 023 Nanopore reads with a total length of 345 Mb were extracted (Table 2: CANU-PY reads and CANU-PY contigs).
 
 The sum of read depth in each 10 kb region (Figure 5) shows that there were more regions where female reads did not map compared to the mixed reads. The regions with no mapped reads from either sample are likely genomic areas that Illumina technology generally can not sequence while the regions where some mixed reads and no female reads mapped are putative Y regions. These regions occurred more often in CANU-Full (257 times, data/read\_depth\_CANU-Full.txt) than NDN-Full (178 times, data/read\_depth\_NDN-Full.txt), indicating more Y-regions in CANU-Full. There's also several peaks at higher coverage (Figure 5); In NDN-Full the mixed reads had a peak of occurrences of regions with an average coverage of 3000 and 6000 while the female reads showed a peak of occurrences of 10 kb regions with slightly under 6000 in coverage. In CANU-Full the higher coverage peaked at slightly below 6000 and 8000 for the mixed sample and slightly below 8000 for the female sample.
 
-![](RackMultipart20230111-1-ytmjru_html_3a595629b9373984.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image8.png)
 _Figure 5: The sum of coverage for both Female and Mixed illumina reads mapped to the different assemblies in 10 kb regions. Note that A and B have different scales on both the Y and X axis. A: NDN-Full showing peaks at 0 and less than 6000 for the female samples and 0, 3000, and less than 6000 for the mixed samples. B: In CANU-Full the female reads showed many occurrences at 0 coverage and slightly below 8000 coverage, while the mixed reads showed peaks at 0, slightly under 6000 and slightly under 8000. The female occurrences at 0 coverage is likely higher in both assemblies because the female reads did not map to Y chromosome regions._
 
 ## 4.2 Assembling the Y chromosome
@@ -343,22 +338,19 @@ _Table 2. Some statistics of both different sets of contigs, extracted reads and
 
 In order to evaluate the two generated assemblies, several steps were conducted. First, an alignment against _D. willistoni_'s putative Y contigs were executed for both assemblies separately.
 
-![](RackMultipart20230111-1-ytmjru_html_99a2cf6f07aaa57f.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image7.png)
 _Figure 6: Mummerplot of A: NDN-FLYE-DCA (Y-axis) against D. willistoni's Y contigs B: CANU-FLYE-DCA (Y-axis) against D. willistoni's Y contigs. Both plots are filtered with a minimum alignment length of 6000 bp._ Red color indicates forward matches whereas blue instead signifies reverse matches.
 
 For CANU-FLYE-DCA we see a better alignment than for NDN-FLYE-DCA (Figure 6A and B). Mummer is unable to find a diagonal line for NDN-FLYE-DCA; sporadic patterns are, however, found on both Figure 6A and B.
 
 Furthermore, the contig lengths of both NDN-FLYE-DCA and CANU-FLYE-DCA were compared to NDN-PY and CANU-PY respectively.
 
-![](RackMultipart20230111-1-ytmjru_html_649eb5a44e2ab57b.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image2.png)
 _Figure 7: Plot A: Contig length histogram of NDN-FLYE-DCA and NDN-PY with a logarithmic Y-axis. Plot B: Contig lengths and coverage of NDN-FLYE-DCA_
 
 In the length analysis for NDN-FLYE-DCA, there is a slight improvement in contiguity (Figure 7A). Although NDN-PY has one much longer contig, which the flye assembler was unable to merge in NDN-FLYE-DCA. NDN-FLYE-DCA shows an increase in smaller contigs. In Figure 7B, a higher coverage for the 4 longest contigs than the rest and then follows a relatively evenly distributed low coverage.
 
-![](RackMultipart20230111-1-ytmjru_html_936d4238dda0a752.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image5.png)
 _Figure 8: Plot A: Contig length histogram of CANU-FLYE-DCA and NDN-PY with a logarithmic Y-axis. Plot B: Contig lengths and coverage of CANU-FLYE-DCA_
 
 When comparing CANU-FLYE-DCA and CANU-PY, we can observe three longer contigs in CANU-FLYE-DCA than the longest contig in CANU-PY (Figure 8). Following the same pattern as previously, CANU-FLYE-DCA exhibits an increase in shorter contigs. In Figure 8B, CANU-FLYE-DCA has an even distribution of coverage throughout the contigs, independent of length.
@@ -369,8 +361,7 @@ If only the contigs with a coverage above 20 of the two assemblies are inspected
 
 Lastly, to gain further insight of the presence of Y-linked genes in the assembly, a RNA expression analysis of abdomen data for both Female and Male were performed. The average read depth was calculated for windows of 1000 bp for both samples, then the difference of the depth was plotted. Interestingly, there appears to be a higher male-specific expression in NDN-FLYE-DCA compared to CANU-FLYE-DCA (Figure 9A and 9B). CANU-FLYE-DCA exhibits 2 peaks with differences larger than 0.15, whereas NDN-FLYE-DCA instead shows 6 peaks.
 
-![](RackMultipart20230111-1-ytmjru_html_ae01ac38c9ae3968.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image12.png)
 _Figure 9: The plots are presenting Male and Female differences in RNA expression, A: NDN-FLYE-DCA, B: CANU-FLYE-DCA._
 
 ## 4.4 Presence of known Y-linked genes
@@ -387,8 +378,7 @@ For the other constructed assemblies that were tried out, the gene fishing of Y-
 
 Genome alignment showed a fragmented Y chromosome in both NDN-Full and CANU-Full, with CANU-Full exhibiting a slightly larger Y chromosome presence. By conducting a differential coverage analysis for both CANU-Full and CANU-PY, assemblies were generated of the resulting contigs and especially CANU-FLYE-DCA show increased contiguity compared to CANU-PY. In regards to gene content, there were a greater amount of Y-specific genes in the CANU-Full compared to NDN-Full, which was also the case for their FLYE-DCA assemblies. Figure 10 shows that the vast majority of the contigs found from DCA and gene fishing were not shared. The consensus of these methods points to CANU-FLYE-DCA being the most complete assembly with regards to Y chromosome content and contiguity, while still missing important known Y-specific genes.
 
-![](RackMultipart20230111-1-ytmjru_html_30e454b27672a66e.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image3.png)
 _Figure 10. Venn diagram of the contigs found in NDN-Full (A) and CANU-Full (B) with DCA and the contigs with hits in gene fishing. The two shared contigs for NDN are ctg000- 300 and 410, and for Canu the seven contigs are tig00000- 208, 224, 310, 461, 585, 597 and 893._
 
 ## **5 Discussion**
