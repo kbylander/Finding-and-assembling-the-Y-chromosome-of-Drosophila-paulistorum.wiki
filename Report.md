@@ -501,5 +501,3 @@ The authors would like to thank our clients at ICM (Department of Cell and Molec
 The listed known Y-linked genes, as well as the result from the different kinds of searches of these genes.
 
 [Gene BLAST](https://docs.google.com/spreadsheets/d/1qu66P6SE2cusboTKNJspPpi3Bco2ORWa5zVM6Kz6afo/edit#gid=1774667191)
-
-20
