@@ -1,5 +1,4 @@
 # Finding and assembling the Y chromosome of _Drosophila paulistorum
-![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image4.png)
 Karl Bylander, Jay Håkansson, Ellen Siggstedt
 
 11/1-2023
