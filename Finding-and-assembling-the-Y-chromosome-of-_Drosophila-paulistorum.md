@@ -1,5 +1,3 @@
-![](RackMultipart20230111-1-ytmjru_html_95727f62a0041d84.png)
-
 Karl Bylander, Jay Håkansson, Ellen Siggstedt
 
 11/1-2023
