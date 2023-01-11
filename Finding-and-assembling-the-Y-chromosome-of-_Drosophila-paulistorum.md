@@ -141,20 +141,6 @@ By doing comparisons to related _Drosophila_ species one can validate if the Y c
 | NDN-PY | NextDenovo putative Y |
 | OR | Orinocan (a semi-species of _Drosophila paulistorum)_ |
 
-##
-
-
-##
-
-
-##
-
-
-##
-
-
-##
-
 
 ## **1 Introduction**
 
@@ -176,8 +162,7 @@ Despite not being involved in sex determination, the Y chromosome affects gene e
 
 The species of interest in this study is _Drosophila paulistorum_ which is a member of the _Drosophila willistoni_ species group [(Zanini](https://www.zotero.org/google-docs/?xa2TqB)[_et al._](https://www.zotero.org/google-docs/?xa2TqB)[2015)](https://www.zotero.org/google-docs/?xa2TqB)_. D. paulistorum_ consists of six semi-species which, depending on what mating configurations are used, result in viable hybrids or no offspring at all. These hybridisation variations are a sign that these semi-species are currently undergoing speciation [(Dobzhansky & Spassky 1959)](https://www.zotero.org/google-docs/?tEAm3W). The semi-species are Amazonian (AM), Andean Brazilian (AB), Centro-American (CA), Interior (IN), Orinocan (OR) and Transitional (TR) [(Baião](https://www.zotero.org/google-docs/?FhxBBa)[_et al._](https://www.zotero.org/google-docs/?FhxBBa)[2019)](https://www.zotero.org/google-docs/?FhxBBa). Outgroups in this project are _D. willistoni_ and _D. melanogaster,_ where _D. melanogaster_ is more distantly related [(Massey & Wittkopp 2016, Zanini](https://www.zotero.org/google-docs/?ya668r)[_et al._](https://www.zotero.org/google-docs/?ya668r)[2018)](https://www.zotero.org/google-docs/?ya668r). All species mentioned can be seen in Figure 1.
 
-![](RackMultipart20230111-1-ytmjru_html_78ab4c3f33d4c59.png)
-
+![](https://github.com/kbylander/Finding-and-assembling-the-Y-chromosome-of-Drosophila-paulistorum/blob/master/data/image1.png)
 _Figure 1. The taxonomic relationships between D. paulistorum, D. willistoni and D. melanogaster. AM is Amazonian, AB is Andean Brazilian, CA is Centro-American, IN is Interior, OR is Orinocan and TR is Transitional. Phylogenetic relationships are taken from_ [_Robe_](https://www.zotero.org/google-docs/?xKxFIB)[_et al._](https://www.zotero.org/google-docs/?xKxFIB)[_(2010_](https://www.zotero.org/google-docs/?xKxFIB)[_) and_](https://www.zotero.org/google-docs/?xKxFIB)[_Finet_](https://www.zotero.org/google-docs/?xKxFIB)[_et al._](https://www.zotero.org/google-docs/?xKxFIB)[_(2021)_](https://www.zotero.org/google-docs/?xKxFIB)_._
 
 ## 2.4 Unique Y chromosome qualities in _Drosophila_
